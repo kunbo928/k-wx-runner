@@ -1,5 +1,12 @@
 # 更新日志
 
+## [0.14.0](https://github.com/kunbo928/k-wx-runner/compare/v0.13.1...v0.14.0) (2026-12-22)
+
+
+### 新功能
+
+* project init ([300d1ff](https://github.com/kunbo928/k-wx-runner/commit/300d1ffe5f6d1ba7630413509d032b3025a054e4))
+
 ## [0.13.1](https://github.com/open-wxa/k-wx-runner/compare/v0.13.0...v0.13.1) (2026-11-12)
 
 
