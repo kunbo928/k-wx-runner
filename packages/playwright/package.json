@@ -1,0 +1,62 @@
+{
+  "name": "@kunbo928/k-wx-runner-playwright",
+  "version": "0.13.1",
+  "description": "Playwright fixture for k-wx-runner: starts the dev server per worker, reads page data and asserts mini-program requests",
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "mini-program",
+    "weapp",
+    "playwright",
+    "fixture",
+    "e2e",
+    "testing",
+    "uni-app"
+  ],
+  "license": "MIT",
+  "author": "kunbo928",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunbo928/k-wx-runner.git",
+    "directory": "packages/playwright"
+  },
+  "homepage": "https://kunbo928.github.io/k-wx-runner/",
+  "bugs": {
+    "url": "https://github.com/kunbo928/k-wx-runner/issues"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "@kunbo928/k-wx-runner-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.64.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

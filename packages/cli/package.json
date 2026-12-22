@@ -1,0 +1,57 @@
+{
+  "name": "k-wx-runner",
+  "version": "0.13.1",
+  "description": "Run WeChat Mini Programs in the browser on the official base library, for debugging and E2E testing",
+  "keywords": [
+    "wechat",
+    "miniprogram",
+    "mini-program",
+    "weapp",
+    "runtime",
+    "simulator",
+    "e2e",
+    "testing",
+    "playwright",
+    "uni-app",
+    "taro"
+  ],
+  "license": "MIT",
+  "author": "kunbo928",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunbo928/k-wx-runner.git",
+    "directory": "packages/cli"
+  },
+  "homepage": "https://kunbo928.github.io/k-wx-runner/",
+  "bugs": {
+    "url": "https://github.com/kunbo928/k-wx-runner/issues"
+  },
+  "types": "./index.d.ts",
+  "bin": {
+    "k-wx-runner": "./bin/k-wx-runner.js"
+  },
+  "files": [
+    "bin",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "dev": "node bin/k-wx-runner.js"
+  },
+  "dependencies": {
+    "@kunbo928/k-wx-runner-core": "workspace:*",
+    "@kunbo928/k-wx-runner-extractor": "workspace:*",
+    "@vercel/detect-agent": "^1.2.7",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "@kunbo928/wxa-viewer": "workspace:*"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "@kunbo928/k-wx-runner-compiler",
+  "version": "0.13.1",
+  "description": "Wrapper around the official WXML/WXSS compilers (wcc/wcsc) shipped with WeChat DevTools",
+  "license": "MIT",
+  "author": "kunbo928",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunbo928/k-wx-runner.git",
+    "directory": "packages/compiler"
+  },
+  "homepage": "https://kunbo928.github.io/k-wx-runner/",
+  "bugs": {
+    "url": "https://github.com/kunbo928/k-wx-runner/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "dependencies": {
+    "@kunbo928/k-wx-runner-extractor": "workspace:*"
+  },
+  "optionalDependencies": {
+    "miniprogram-compiler": "0.2.3"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
