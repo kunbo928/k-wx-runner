@@ -1,0 +1,38 @@
+{
+  "name": "@kunbo928/k-wx-runner-extractor",
+  "version": "0.13.1",
+  "description": "Locate and extract the official WeChat mini-program base library from a local WeChat DevTools installation",
+  "license": "MIT",
+  "author": "kunbo928",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunbo928/k-wx-runner.git",
+    "directory": "packages/extractor"
+  },
+  "homepage": "https://kunbo928.github.io/k-wx-runner/",
+  "bugs": {
+    "url": "https://github.com/kunbo928/k-wx-runner/issues"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "optionalDependencies": {
+    "@open-wxa/wxa-baselib": "^0.1.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
