@@ -1,6 +1,6 @@
 {
   "name": "@kunbo928/k-wx-runner-playwright",
-  "version": "0.13.1",
+  "version": "0.14.0",
   "description": "Playwright fixture for k-wx-runner: starts the dev server per worker, reads page data and asserts mini-program requests",
   "keywords": [
     "wechat",

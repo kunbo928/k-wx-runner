@@ -1,6 +1,6 @@
 {
   "name": "@kunbo928/k-wx-runner-extractor",
-  "version": "0.13.1",
+  "version": "0.14.0",
   "description": "Locate and extract the official WeChat mini-program base library from a local WeChat DevTools installation",
   "license": "MIT",
   "author": "kunbo928",
